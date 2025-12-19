@@ -1,0 +1,7 @@
+{
+  "name": "PetPal - Adoção de Pets",
+  "description": "Uma plataforma moderna e elegante para gestão e adoção de animais de estimação, com recursos inteligentes de IA para gerar descrições cativantes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
